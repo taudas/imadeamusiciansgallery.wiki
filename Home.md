@@ -1,4 +1,4 @@
-`63 lines (62 sloc)  2.21 KB
+```63 lines (62 sloc)  2.21 KB
   
 <!DOCTYPE html>
 <html lang="en">
@@ -62,5 +62,5 @@ includeHTML();
 </script>
 
 </body>
-</html>`
+</html>```
 
