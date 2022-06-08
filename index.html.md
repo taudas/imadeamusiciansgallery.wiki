@@ -1,4 +1,5 @@
-```63 lines (62 sloc)  2.21 KB
+```
+63 lines (62 sloc)  2.21 KB
   
 <!DOCTYPE html>
 <html lang="en">
@@ -9,9 +10,13 @@
     <title>You Must Listen to Dangling Ganglion</title>
 </head>
 <body style="background-color: #16161d">
-  <div>
-  <center><h1><a style="color:#f44336" href="https://dangling-ganglion.bandcamp.com/">Welcome to the Musician's Gallery</br>Visit Dangling Ganglion on Bandcamp</a></center></h1>
-  </div>
+
+/* first show a welcome phrase and the bandcamp link */
+<div>
+<center><h1><a style="color:#f44336" href="https://dangling-ganglion.bandcamp.com/">Welcome to the Musician's Gallery</br>Visit Dangling Ganglion on Bandcamp</a></center></h1>
+</div>
+
+/* next this div and script shows the specified iframe from cloudflare - note the hard-coded video uid to show a default video */
 <div style="position: relative; padding-top: 74.8936170212766%;">
 <iframe id="id"
  src=""
@@ -27,6 +32,8 @@ urlParams = urlParams.toString();
 if (urlParams) {var iframeUrl = baseUrl + urlParams};
 document.getElementsByTagName("iframe")[0].src = iframeUrl ;
 </script>
+
+/* this script implements including an external file */
 <script>
 function includeHTML() {
  var z, i, elmnt, file, xhttp;
@@ -56,10 +63,10 @@ function includeHTML() {
  }
 }
 </script>
+
+/* this div has the included pre-generated set of links */
 <div style="display:table; margin-right: auto; margin-left:auto;" w3-include-html="./links.html"></div>
-<script>
-includeHTML();
-</script>
+<script>includeHTML();</script>
 
 </body>
 </html>```
