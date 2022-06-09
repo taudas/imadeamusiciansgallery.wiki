@@ -1,4 +1,5 @@
 ```
+index.html and links.html for the musicians gallery app with comments
 63 lines (62 sloc)  2.21 KB
   
 <!DOCTYPE html>
